@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEXUS 2026 | Computación Cuántica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <i class="fas fa-microchip"></i>
+      <span class="logo-text">NEXUS</span>
+      <span class="badge">2026</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+      <li><a href="quantum.html" class="active"><i class="fas fa-atom"></i> Cuántica</a></li>
+      <li><a href="edge.html"><i class="fas fa-satellite-dish"></i> Edge</a></li>
+      <li><a href="heterogenea.html"><i class="fas fa-puzzle-piece"></i> Heterogénea</a></li>
+      <li><a href="ia-hardware.html"><i class="fas fa-brain"></i> IA+HW</a></li>
+      <li><a href="simuladores.html" class="nav-cta"><i class="fas fa-flask"></i> Simuladores</a></li>
+    </ul>
+  </div>
+</nav>
+<section class="page-hero quantum-hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="hero-icon"><i class="fas fa-atom"></i></div>
+      <h1>Computación <span class="gradient-text">Cuántica</span></h1>
+      <p>La nueva era del procesamiento exponencial</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <div class="content-grid">
+      <div class="content-text">
+        <h2>¿Qué es la computación cuántica?</h2>
+        <p>Aprovecha principios de la mecánica cuántica —superposición, entrelazamiento e interferencia— para procesar información de formas imposibles para los bits clásicos. Un solo qubit puede representar 0, 1 o cualquier combinación simultánea.</p>
+        <p>Con N qubits en superposición, el sistema representa 2ᴺ estados al mismo tiempo. A 300 qubits, los estados posibles superan el número de átomos en el universo observable.</p>
+        <div class="highlight-box quantum">
+          <i class="fas fa-lightbulb"></i>
+          <div><strong>Dato clave:</strong> Google Willow (2024) resuelve en 5 minutos un benchmark que tomaría 10 septillones de años a supercomputadoras clásicas.</div>
+        </div>
+      </div>
+      <div class="content-visual">
+        <div class="quantum-sphere">
+          <div class="sphere"></div>
+          <div class="orbits">
+            <div class="orbit"></div>
+            <div class="orbit"></div>
+            <div class="orbit"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section section-alt">
+  <div class="container">
+    <div class="text-center"><h2>Tres principios fundamentales</h2></div>
+    <div class="principles-grid">
+      <div class="principle-card">
+        <div class="principle-icon"><i class="fas fa-wave-square"></i></div>
+        <h3>Superposición</h3>
+        <p>Un qubit existe en la combinación α|0⟩ + β|1⟩ simultáneamente hasta ser medido. N qubits representan 2ᴺ estados al mismo tiempo.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon"><i class="fas fa-link"></i></div>
+        <h3>Entrelazamiento</h3>
+        <p>Dos qubits entrelazados comparten estado cuántico: medir uno colapsa instantáneamente al otro, sin importar la distancia.</p>
+      </div>
+      <div class="principle-card">
+        <div class="principle-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Interferencia</h3>
+        <p>Los algoritmos cuánticos amplifican probabilidades de respuestas correctas y cancelan las incorrectas, guiando el cómputo a soluciones óptimas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <div class="text-center"><h2>Clásico vs Cuántico</h2></div>
+    <div class="comparison-table">
+      <div class="comparison-row header"><div>Característica</div><div>Computación Clásica</div><div>Computación Cuántica</div></div>
+      <div class="comparison-row"><div>Unidad base</div><div>Bit — 0 ó 1</div><div>Qubit — 0, 1 o ambos</div></div>
+      <div class="comparison-row"><div>Estados (n=10 unidades)</div><div>10 combinaciones</div><div>2¹⁰ = 1,024 simultáneos</div></div>
+      <div class="comparison-row"><div>Factorizar 2048-bit</div><div>Miles de años</div><div>~Horas (Algoritmo de Shor)</div></div>
+      <div class="comparison-row"><div>Temperatura de operación</div><div>Ambiente (~25°C)</div><div>~15 milikelvin (casi 0 absoluto)</div></div>
+      <div class="comparison-row"><div>Error por operación</div><div>~10⁻¹⁸</div><div>~10⁻³ (mejorando rápidamente)</div></div>
+      <div class="comparison-row"><div>Tipo de paralelismo</div><div>Secuencial / multi-núcleo</div><div>Exponencial cuántico</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section section-alt">
+  <div class="container">
+    <div class="text-center"><h2>Hitos 2019 → 2026</h2></div>
+    <div class="milestones-grid">
+      <div class="milestone"><span>2019</span> Google Sycamore (53 qubits) — Supremacía cuántica: 200 seg vs 10,000 años en supercomputadora.</div>
+      <div class="milestone"><span>2021</span> IBM Eagle (127 qubits) — Primer procesador con más de 100 qubits. Arquitectura heavy-hex.</div>
+      <div class="milestone"><span>2023</span> IBM Condor (1,121 qubits) + Heron — Supera el millar. Puertas de 2 qubits con fidelidad ~99.9%.</div>
+      <div class="milestone"><span>2024</span> Google Willow (105 qubits) — Corrección de errores mejora exponencialmente al escalar. Publicado en Nature.</div>
+      <div class="milestone"><span>2025</span> Microsoft Majorana 1 — Primer qubit topológico. Potencialmente más estable y escalable.</div>
+      <div class="milestone"><span>2026</span> IBM proyecta 100,000 qubits lógicos. Inicio de la era de la computación cuántica práctica.</div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><i class="fas fa-microchip"></i><span>NEXUS <span>2026</span></span></div>
+        <p>Explorando el futuro de la arquitectura de computadores.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><h4>Tendencias</h4><ul>
+          <li><a href="quantum.html"><i class="fas fa-atom"></i> Cuántica</a></li>
+          <li><a href="edge.html"><i class="fas fa-satellite-dish"></i> Edge</a></li>
+          <li><a href="heterogenea.html"><i class="fas fa-puzzle-piece"></i> Heterogénea</a></li>
+          <li><a href="ia-hardware.html"><i class="fas fa-brain"></i> IA+HW</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Recursos</h4><ul>
+          <li><a href="simuladores.html"><i class="fas fa-flask"></i> Simuladores</a></li>
+          <li><a href="simuladores.html#referencias"><i class="fas fa-book"></i> Referencias</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">Grupo 7 · Arquitectura de Computadores 2026 · Entregado en SPLAVIA</div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

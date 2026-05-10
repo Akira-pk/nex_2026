@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEXUS 2026 | IA aplicada al Hardware</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <i class="fas fa-microchip"></i>
+      <span class="logo-text">NEXUS</span>
+      <span class="badge">2026</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+      <li><a href="quantum.html"><i class="fas fa-atom"></i> Cuántica</a></li>
+      <li><a href="edge.html"><i class="fas fa-satellite-dish"></i> Edge</a></li>
+      <li><a href="heterogenea.html"><i class="fas fa-puzzle-piece"></i> Heterogénea</a></li>
+      <li><a href="ia-hardware.html" class="active"><i class="fas fa-brain"></i> IA+HW</a></li>
+      <li><a href="simuladores.html" class="nav-cta"><i class="fas fa-flask"></i> Simuladores</a></li>
+    </ul>
+  </div>
+</nav>
+<section class="page-hero ia-hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="hero-icon"><i class="fas fa-brain"></i></div>
+      <h1>IA Aplicada al <span class="gradient-text">Hardware</span></h1>
+      <p>Cuando la inteligencia artificial diseña el silicio</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <div class="content-grid">
+      <div class="content-text">
+        <h2>La convergencia más profunda</h2>
+        <p>La IA no solo corre en el hardware: ahora diseña chips, optimiza su uso en tiempo real y predice fallos antes de que ocurran. Es la convergencia más profunda entre software y silicio.</p>
+        <p>En 2026, modelos como Llama 3.1 8B corren completamente en NPU de smartphones con latencia &lt;50ms y sin conexión a internet, gracias a aceleradoras on-device de 75+ TOPS.</p>
+        <div class="highlight-box ia">
+          <i class="fas fa-robot"></i>
+          <div><strong>AlphaChip (Google DeepMind):</strong> Diseña floorplans de TPUs en horas usando reinforcement learning, superando a ingenieros humanos en densidad y rendimiento.</div>
+        </div>
+      </div>
+      <div class="content-visual">
+        <div class="ia-pipeline">
+          <div class="pipeline-step"><i class="fas fa-file-alt"></i><span>Especificación</span></div>
+          <i class="fas fa-arrow-right"></i>
+          <div class="pipeline-step"><i class="fas fa-brain"></i><span>LLM Análisis</span></div>
+          <i class="fas fa-arrow-right"></i>
+          <div class="pipeline-step"><i class="fas fa-draw-polygon"></i><span>RL Floorplan</span></div>
+          <i class="fas fa-arrow-right"></i>
+          <div class="pipeline-step"><i class="fas fa-check-circle"></i><span>Verificación</span></div>
+          <i class="fas fa-arrow-right"></i>
+          <div class="pipeline-step"><i class="fas fa-industry"></i><span>Fabricación</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section section-alt">
+  <div class="container">
+    <div class="text-center"><h2>Tres Aplicaciones Clave</h2></div>
+    <div class="applications-grid">
+      <div class="application-card">
+        <i class="fas fa-draw-polygon"></i>
+        <h3>Diseño de Chips con IA</h3>
+        <p>AlphaChip usa reinforcement learning para el floorplan de TPUs. ChipNeMo (NVIDIA) analiza RTL y predice problemas de timing antes de fabricar.</p>
+        <div class="app-metric">6h vs semanas manuales</div>
+      </div>
+      <div class="application-card">
+        <i class="fas fa-bolt"></i>
+        <h3>Asignación Dinámica On-Chip</h3>
+        <p>Modelos ligeros de RL deciden en microsegundos qué unidad ejecuta cada instrucción. Apple Adaptive Performance ajusta voltaje por núcleo en tiempo real.</p>
+        <div class="app-metric">&lt;1μs latencia de decisión</div>
+      </div>
+      <div class="application-card">
+        <i class="fas fa-chart-area"></i>
+        <h3>Compiladores con IA</h3>
+        <p>MLIR y compiladores como TVM reescriben código binario dinámicamente para aprovechar la unidad más eficiente. Hasta 3× speedup vs compilación estática.</p>
+        <div class="app-metric">3× speedup vs compilador estático</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <div class="text-center"><h2>Métricas de IA on-device 2026</h2></div>
+    <div class="comparison-table">
+      <div class="comparison-row header"><div>Chip</div><div>NPU / TOPS</div><div>Rendimiento LLM</div></div>
+      <div class="comparison-row"><div><strong>Qualcomm Snapdragon 8 Elite</strong></div><div>75 TOPS</div><div>Llama 3.1 8B a 75 tok/s</div></div>
+      <div class="comparison-row"><div><strong>Apple M4 (Neural Engine)</strong></div><div>38 TOPS</div><div>Modelos 3B con latencia &lt;30ms</div></div>
+      <div class="comparison-row"><div><strong>AMD Ryzen AI 9 HX (XDNA 2)</strong></div><div>50 TOPS</div><div>Phi-3 Mini a 60 tok/s en CPU+NPU</div></div>
+      <div class="comparison-row"><div><strong>Intel Core Ultra 200 (NPU 4)</strong></div><div>13 TOPS</div><div>Modelos hasta 4B on-device</div></div>
+      <div class="comparison-row"><div><strong>Samsung Exynos 2500</strong></div><div>34 TOPS</div><div>Gemma 2B en tiempo real</div></div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><i class="fas fa-microchip"></i><span>NEXUS <span>2026</span></span></div>
+        <p>Explorando el futuro de la arquitectura de computadores.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><h4>Tendencias</h4><ul>
+          <li><a href="quantum.html"><i class="fas fa-atom"></i> Cuántica</a></li>
+          <li><a href="edge.html"><i class="fas fa-satellite-dish"></i> Edge</a></li>
+          <li><a href="heterogenea.html"><i class="fas fa-puzzle-piece"></i> Heterogénea</a></li>
+          <li><a href="ia-hardware.html"><i class="fas fa-brain"></i> IA+HW</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Recursos</h4><ul>
+          <li><a href="simuladores.html"><i class="fas fa-flask"></i> Simuladores</a></li>
+          <li><a href="simuladores.html#referencias"><i class="fas fa-book"></i> Referencias</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">Grupo 7 · Arquitectura de Computadores 2026 · Entregado en SPLAVIA</div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

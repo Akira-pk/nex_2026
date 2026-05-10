@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEXUS 2026 | Edge Computing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <i class="fas fa-microchip"></i>
+      <span class="logo-text">NEXUS</span>
+      <span class="badge">2026</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+      <li><a href="quantum.html"><i class="fas fa-atom"></i> Cuántica</a></li>
+      <li><a href="edge.html" class="active"><i class="fas fa-satellite-dish"></i> Edge</a></li>
+      <li><a href="heterogenea.html"><i class="fas fa-puzzle-piece"></i> Heterogénea</a></li>
+      <li><a href="ia-hardware.html"><i class="fas fa-brain"></i> IA+HW</a></li>
+      <li><a href="simuladores.html" class="nav-cta"><i class="fas fa-flask"></i> Simuladores</a></li>
+    </ul>
+  </div>
+</nav>
+<section class="page-hero edge-hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="hero-icon"><i class="fas fa-satellite-dish"></i></div>
+      <h1>Edge <span class="gradient-text">Computing</span></h1>
+      <p>El procesamiento donde nacen los datos</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <div class="content-grid">
+      <div class="content-text">
+        <h2>¿Qué es Edge Computing?</h2>
+        <p>Edge computing lleva el procesamiento al lugar donde se generan los datos: dispositivos IoT, vehículos, fábricas y ciudades. Elimina la necesidad de enviar datos a un centro de datos remoto para procesarlos.</p>
+        <p>En 2026, el 75% de los datos empresariales se procesa fuera del centro de datos tradicional (IDC, 2025). La clave está en reducir latencias a sub-milisegundo para aplicaciones en tiempo real.</p>
+        <div class="highlight-box edge">
+          <i class="fas fa-chart-line"></i>
+          <div><strong>Mercado 2026:</strong> $232 mil millones USD, creciendo al 38% anual según IDC Research.</div>
+        </div>
+      </div>
+      <div class="content-visual">
+        <div class="edge-diagram">
+          <div class="edge-node"><i class="fas fa-mobile-alt"></i><span>Far Edge / Dispositivos</span><div class="latency">&lt;1ms</div></div>
+          <div class="edge-arrow"><i class="fas fa-arrow-down"></i></div>
+          <div class="edge-node"><i class="fas fa-tower-cell"></i><span>Near Edge / MEC 5G</span><div class="latency">1–10ms</div></div>
+          <div class="edge-arrow"><i class="fas fa-arrow-down"></i></div>
+          <div class="edge-node"><i class="fas fa-cloud"></i><span>Cloud Central</span><div class="latency">50–200ms</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section section-alt">
+  <div class="container">
+    <div class="text-center"><h2>Casos de Uso Reales 2025–2026</h2></div>
+    <div class="use-cases-grid">
+      <div class="use-case"><i class="fas fa-car"></i><h3>Vehículos Autónomos</h3><p>Tesla FSD v13 procesa 2,300 TOPS con el chip HW4 embarcado. Latencia &lt;100ms imposible por cloud.</p></div>
+      <div class="use-case"><i class="fas fa-industry"></i><h3>Manufactura Inteligente</h3><p>NVIDIA Jetson Orin NX detecta defectos a 100fps sin enviar frames a la nube. Industry 5.0.</p></div>
+      <div class="use-case"><i class="fas fa-hospital"></i><h3>Cirugía Robótica</h3><p>Requiere latencias &lt;5ms. Edge nodes locales procesan imágenes diagnósticas en hospitales rurales.</p></div>
+      <div class="use-case"><i class="fas fa-city"></i><h3>Smart Cities</h3><p>Semáforos adaptativos con visión computacional. Datos privados procesados localmente sin ir a la nube.</p></div>
+      <div class="use-case"><i class="fas fa-gamepad"></i><h3>Cloud Gaming / XR</h3><p>NVIDIA GeForce NOW y Xbox Cloud Gaming: servidores edge con latencia de render &lt;20ms a 120fps.</p></div>
+      <div class="use-case"><i class="fas fa-bolt"></i><h3>Redes Eléctricas</h3><p>Subestaciones con edge AI balancean integración de solar/eólica variable sin control remoto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="container">
+    <div class="text-center"><h2>Far Edge vs Near Edge vs Cloud</h2></div>
+    <div class="comparison-table">
+      <div class="comparison-row header"><div>Característica</div><div>Far Edge (Dispositivo)</div><div>Near Edge (MEC 5G)</div></div>
+      <div class="comparison-row"><div>Latencia</div><div>&lt;1ms</div><div>1–10ms</div></div>
+      <div class="comparison-row"><div>Cómputo disponible</div><div>Bajo (mW–W)</div><div>Medio (kW)</div></div>
+      <div class="comparison-row"><div>Casos de uso</div><div>Sensores, pre-filtrado</div><div>Inferencia IA, video</div></div>
+      <div class="comparison-row"><div>Ejemplo hardware</div><div>Microcontroladores, SoC</div><div>NVIDIA Jetson, Intel NUC</div></div>
+      <div class="comparison-row"><div>Privacidad de datos</div><div>Máxima (datos nunca salen)</div><div>Alta (datos regionales)</div></div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><i class="fas fa-microchip"></i><span>NEXUS <span>2026</span></span></div>
+        <p>Explorando el futuro de la arquitectura de computadores.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col"><h4>Tendencias</h4><ul>
+          <li><a href="quantum.html"><i class="fas fa-atom"></i> Cuántica</a></li>
+          <li><a href="edge.html"><i class="fas fa-satellite-dish"></i> Edge</a></li>
+          <li><a href="heterogenea.html"><i class="fas fa-puzzle-piece"></i> Heterogénea</a></li>
+          <li><a href="ia-hardware.html"><i class="fas fa-brain"></i> IA+HW</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Recursos</h4><ul>
+          <li><a href="simuladores.html"><i class="fas fa-flask"></i> Simuladores</a></li>
+          <li><a href="simuladores.html#referencias"><i class="fas fa-book"></i> Referencias</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">Grupo 7 · Arquitectura de Computadores 2026 · Entregado en SPLAVIA</div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
